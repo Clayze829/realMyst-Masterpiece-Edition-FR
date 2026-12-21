@@ -2,7 +2,7 @@
 
 > This product contains trademarks and/or copyrighted works of Cyan. All rights reserved by Cyan. This product is not official and is not endorsed by Cyan.
 
-**1.0 Bêta en préparation · Windows · Steam et GOG**
+**1.0 Bêta privée · Windows · Steam et GOG**
 
 Ce projet de fans propose de découvrir l’île de Myst en français, des premiers indices sur le quai aux dialogues des livres rouge et bleu. La traduction couvre les menus, le tutoriel, les indices, les journaux, des inscriptions dans les décors, les sous-titres et le doublage de plusieurs scènes.
 
@@ -41,8 +41,9 @@ Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même in
 | GOG, copie de test | 0.99d | Installation sur la base anglaise vérifiée |
 | GOG, copie de test | 0.99e | Sélection manuelle, vérification, désinstallation et réinstallation |
 | Steam et GOG | 0.99e | Détection simultanée des deux installations |
+| GOG, copie de test | 1.0 Bêta | Génération sous Windows, lancement de l’installateur et vérification des 252 fichiers français déjà installés |
 
-Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. La 1.0 Bêta reprend le kit 0.99d et le mécanisme de restauration 0.99e. Sa compilation et son exécution sous Windows restent à confirmer. La vérification de toutes les scènes et fins en jeu reste à terminer.
+Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. La 1.0 Bêta reprend le kit 0.99d et le mécanisme de restauration 0.99e. Le cycle de désinstallation et de réinstallation avec l’exécutable 1.0 reste à confirmer. La vérification de toutes les scènes et fins en jeu reste à terminer.
 
 ## Pourquoi certaines vidéos ralentissent-elles légèrement ?
 
