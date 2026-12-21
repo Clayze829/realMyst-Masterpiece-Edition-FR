@@ -12,6 +12,15 @@ La bêta est en essai privé. Ce dépôt rassemble la documentation et les signa
 
 *Capture de la bêta 0.99 sur GOG.*
 
+## Notes de version — 1.0 Bêta
+
+Cette première bêta 1.0 regroupe les améliorations testées au fil des versions 0.99.
+
+- **Installation** — Un seul exécutable pour Windows avec la traduction intégrée. Si plusieurs copies sont présentes, choisissez celle à traduire avant de lancer la vérification.
+- **Déplacements** — En mode libre, la case **Clavier AZERTY** bascule entre ZQSD et WASD. Le schéma des touches et les indications du tutoriel suivent votre choix.
+- **Dialogues** — Les livres rouge et bleu disposent de sous-titres français. La durée de certaines séquences a été ajustée pour mieux synchroniser les lèvres avec les voix françaises.
+- **Restauration** — L’installateur conserve les fichiers originaux. En cas de fichier inconnu, vérifiez le dossier indiqué avant de poursuivre et conservez la sauvegarde.
+
 ## Installer la traduction
 
 Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur Steam ou GOG.
@@ -41,9 +50,9 @@ Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même in
 | GOG, copie de test | 0.99d | Installation sur la base anglaise vérifiée |
 | GOG, copie de test | 0.99e | Sélection manuelle, vérification, désinstallation et réinstallation |
 | Steam et GOG | 0.99e | Détection simultanée des deux installations |
-| GOG, copie de test | 1.0 Bêta | Génération sous Windows, lancement de l’installateur et vérification des 252 fichiers français déjà installés |
+| GOG, copie de test | 1.0 Bêta | Génération sous Windows, vérification, désinstallation (0/252 FR), réinstallation (252/252 FR) et lancement du jeu en français |
 
-Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. La 1.0 Bêta reprend le kit 0.99d et le mécanisme de restauration 0.99e. Le cycle de désinstallation et de réinstallation avec l’exécutable 1.0 reste à confirmer. La vérification de toutes les scènes et fins en jeu reste à terminer.
+Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. La 1.0 Bêta reprend le kit 0.99d et le mécanisme de restauration 0.99e. Sur Steam, le cycle complet a été testé avec la 0.99d. Il reste à le reproduire avec l’exécutable 1.0. La vérification de toutes les scènes et fins en jeu reste à terminer.
 
 ## Pourquoi certaines vidéos ralentissent-elles légèrement ?
 
