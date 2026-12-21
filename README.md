@@ -6,7 +6,9 @@ Explorez l’île de Myst en français avec cette traduction non officielle de l
 
 **Il vous faut une copie anglaise de realMyst: Masterpiece Edition sur Windows (Steam ou GOG).**
 
-[![Télécharger realMyst_FR.exe — 1.0 Bêta](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-realMyst__FR.exe%20%C2%B7%201.0%20B%C3%AAta-12645F?style=for-the-badge)](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/download/v1.0.0-beta.1/realMyst_FR.exe)
+**Avant de télécharger** · [2 alertes sur 68 moteurs le 21 décembre 2026](#securite) · Faux positifs possibles, non confirmés.
+
+[![Télécharger realMyst_FR.exe — 1.0 Bêta](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-realMyst__FR.exe%20%C2%B7%201.0%20B%C3%AAta-12645F?style=for-the-badge)](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/download/v1.0.0-beta.1/realMyst_FR.exe) [![VirusTotal — consulter le rapport](https://img.shields.io/badge/VirusTotal-Voir%20le%20rapport-965500?style=for-the-badge)](https://www.virustotal.com/gui/file/96106dd2fe5f8c6de5f2e57f20c8d6573057096b503d824a1d8588ab7e2da3c4/detection)
 
 **[Page de téléchargement](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/tag/v1.0.0-beta.1)** · 177,6 Mio · [Vérifier le fichier](#empreinte) · [Installer](#installer) · [Désinstaller](#desinstaller)
 
@@ -48,6 +50,23 @@ Cette première bêta 1.0 regroupe les améliorations testées au fil des versio
 - **Déplacements** — En mode libre, la case **Clavier AZERTY** bascule entre ZQSD et WASD. Le schéma des touches et les indications du tutoriel suivent votre choix.
 - **Dialogues** — Les livres rouge et bleu disposent de sous-titres français. La durée de certaines séquences a été ajustée pour mieux synchroniser les lèvres avec les voix françaises.
 - **Restauration** — L’installateur conserve les fichiers originaux. En cas de fichier inconnu, vérifiez le dossier indiqué avant de poursuivre et conservez la sauvegarde.
+
+<a id="securite"></a>
+
+## Sécurité et transparence
+
+Le 21 décembre 2026, [VirusTotal](https://www.virustotal.com/gui/file/96106dd2fe5f8c6de5f2e57f20c8d6573057096b503d824a1d8588ab7e2da3c4/detection) affichait **2 alertes sur 68 moteurs** pour `realMyst_FR.exe` (1.0 Bêta). L’empreinte SHA-256 du rapport correspond à celle de l’installateur publié. Les résultats peuvent évoluer.
+
+| Moteur | Verdict affiché |
+| --- | --- |
+| Arctic Wolf | `Unsafe` |
+| McAfee Scanner | `Ti!96106DD2FE5F` |
+
+**Pourquoi envisageons-nous des faux positifs ?** L’[analyse du comportement](https://www.virustotal.com/gui/file/96106dd2fe5f8c6de5f2e57f20c8d6573057096b503d824a1d8588ab7e2da3c4/behavior) montrait que l’installateur recherchait le jeu dans le dossier GOG et consultait la clé de registre de Steam. Ces opérations correspondent à la détection des installations. Le rapport disponible ne signalait aucune communication réseau pendant cette exécution.
+
+Certaines analyses étaient encore en cours. Rien ne confirmait que le test avait couvert toute l’installation. Ces observations ne permettent donc ni d’expliquer les deux alertes ni de garantir l’innocuité du fichier. Nous n’avons reçu aucune confirmation de faux positif de la part des deux éditeurs.
+
+**Si votre antivirus signale le fichier, suspendez l’installation et gardez vos protections actives.** Vous pouvez signaler l’alerte dans [Issues](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/issues) avec le nom du moteur, le verdict exact et l’empreinte du fichier, sans données personnelles.
 
 <a id="empreinte"></a>
 
