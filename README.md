@@ -2,7 +2,7 @@
 
 > This product contains trademarks and/or copyrighted works of Cyan. All rights reserved by Cyan. This product is not official and is not endorsed by Cyan.
 
-**0.99 Bêta · Windows · Édition GOG**
+**0.99d Bêta · Windows · Steam et GOG**
 
 Ce projet de fans propose de découvrir l’île de Myst en français, des premiers indices sur le quai aux dialogues des livres rouge et bleu. La traduction couvre les menus, le tutoriel, les indices, les journaux, des inscriptions dans les décors, les sous-titres et le doublage de plusieurs scènes.
 
@@ -10,24 +10,36 @@ La bêta est en essai privé. Ce dépôt rassemble la documentation et les signa
 
 ![L’installateur reconnaît les 252 fichiers de la version anglaise avant installation](images/installation.webp)
 
+*Capture de la bêta 0.99 sur GOG.*
+
 ## Installer la traduction
 
-Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur GOG.
+Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur Steam ou GOG.
 
-1. Fermez le jeu et GOG Galaxy, puis lancez `realMyst_FR.exe`. La traduction est intégrée. Vous n’avez besoin d’aucune archive supplémentaire.
-2. Contrôlez le dossier sélectionné, surtout si vous avez plusieurs copies. Avec **Parcourir**, choisissez le dossier qui contient `realMyst.exe`.
+1. Fermez le jeu et quittez complètement Steam et GOG Galaxy, puis lancez `realMyst_FR.exe`. La traduction est intégrée. Vous n’avez besoin d’aucune archive supplémentaire.
+2. L’installateur recherche Steam en premier, puis GOG. Contrôlez le dossier sélectionné, surtout si vous avez plusieurs copies. Avec **Parcourir**, choisissez le dossier qui contient `realMyst.exe`.
 3. Cliquez sur **Vérifier**. La barre à 100 % indique la fin du contrôle. La ligne **0 / 252 FR** indique que le jeu est en anglais.
 4. Vérifiez l’espace disponible, cliquez sur **Installer** et attendez **252 / 252 FR** avant de lancer le jeu.
 
 Conservez le dossier `Sauvegarde_realMyst_FR_86` créé dans le dossier du jeu. Il contient les originaux nécessaires à la restauration. Deux copies du jeu peuvent partager la même progression.
 
+## Choisir le clavier
+
+Dans les réglages du jeu, cochez **Clavier AZERTY** pour utiliser **ZQSD** en déplacement libre. Décochez cette case pour revenir au **QWERTY** et aux touches **WASD**. Les pictogrammes et le tutoriel suivent la disposition choisie. Le jeu mémorise ce choix sans modifier le clavier de Windows.
+
 ## Revenir à la version anglaise
 
-Fermez le jeu et Galaxy. Relancez l’installateur, sélectionnez la même copie et cliquez sur **Désinstaller**. Attendez **0 / 252 FR**. En cas d’erreur, conservez la sauvegarde et consultez **Journal** avant toute nouvelle tentative.
+Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même installateur, sélectionnez la même copie et cliquez sur **Désinstaller**. Attendez **0 / 252 FR**. En cas d’erreur, conservez la sauvegarde et consultez **Journal** avant toute nouvelle tentative.
 
 ## Ce qui a été testé
 
-Sur une copie GOG sous Windows, le testeur a confirmé l’installation des 252 fichiers, l’ouverture du journal et le retour à la version anglaise avec la bêta 0.99. Le compteur indique l’état des fichiers. La vérification en jeu de chaque scène et de chaque fin reste à terminer. La compatibilité avec Steam et les autres systèmes reste à vérifier.
+| Édition Windows | Version du patch | Essais confirmés |
+| --- | --- | --- |
+| Steam, build 3136950 | 0.99d | Installation, lancement en français, désinstallation et relance en anglais |
+| GOG | 0.99 | Installation, journal et retour en anglais |
+| GOG | 0.99c | Case AZERTY, déplacements et pictogrammes |
+
+Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. Il reste à tester la 0.99d sur une copie GOG vierge et à vérifier toutes les scènes et fins en jeu.
 
 ## Pourquoi certaines vidéos ralentissent-elles légèrement ?
 
@@ -35,7 +47,7 @@ Certaines répliques françaises durent plus longtemps que les mouvements des l�
 
 ## Signaler un problème
 
-Dans **Issues**, choisissez **New issue** puis **Signaler une anomalie**. Précisez le lieu, les étapes et la version du patch. Pour une réplique, indiquez le personnage et le moment où le problème survient. Masquez vos données personnelles et gardez les révélations hors du titre.
+Dans **Issues**, choisissez **New issue** puis **Signaler une anomalie**. Précisez l’édition (Steam ou GOG), le lieu, les étapes et la version du patch. Pour une réplique, indiquez le personnage et le moment où le problème survient. Masquez vos données personnelles et gardez les révélations hors du titre.
 
 ## Crédits
 
