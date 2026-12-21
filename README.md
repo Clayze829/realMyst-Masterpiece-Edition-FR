@@ -21,6 +21,16 @@ Cette première bêta 1.0 regroupe les améliorations testées au fil des versio
 - **Dialogues** — Les livres rouge et bleu disposent de sous-titres français. La durée de certaines séquences a été ajustée pour mieux synchroniser les lèvres avec les voix françaises.
 - **Restauration** — L’installateur conserve les fichiers originaux. En cas de fichier inconnu, vérifiez le dossier indiqué avant de poursuivre et conservez la sauvegarde.
 
+## Vérifier le téléchargement sous Windows
+
+Une fois l’empreinte de référence disponible, ouvrez PowerShell dans le dossier contenant `realMyst_FR.exe` et lancez cette commande avant l’installation.
+
+```powershell
+(Get-FileHash -LiteralPath '.\realMyst_FR.exe' -Algorithm SHA256).Hash
+```
+
+Comparez les 64 caractères au début du fichier `realMyst_FR.exe.sha256` de la même version, sans tenir compte des majuscules. Si les valeurs diffèrent, ne lancez pas le programme. Une empreinte identique confirme que les fichiers correspondent, sans garantir à elle seule leur provenance.
+
 ## Installer la traduction
 
 Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur Steam ou GOG.
