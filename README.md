@@ -1,12 +1,18 @@
-# Projet de traduction française pour realMyst: Masterpiece Edition
+# realMyst: Masterpiece Edition en français
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square) ![Steam](https://img.shields.io/badge/Steam-1B2838?style=flat-square) ![GOG](https://img.shields.io/badge/GOG-86328A?style=flat-square) ![Clavier AZERTY](https://img.shields.io/badge/Clavier-AZERTY-125C58?style=flat-square)
+
+Explorez l’île de Myst en français avec cette traduction non officielle de l’édition de 2014. Retrouvez les menus, le tutoriel, les indices, les journaux et des inscriptions en français, ainsi que des sous-titres et des voix françaises dans plusieurs scènes.
+
+**Il vous faut une copie anglaise de realMyst: Masterpiece Edition sur Windows (Steam ou GOG).**
+
+[![Télécharger realMyst_FR.exe — 1.0 Bêta](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-realMyst__FR.exe%20%C2%B7%201.0%20B%C3%AAta-12645F?style=for-the-badge)](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/download/v1.0.0-beta.1/realMyst_FR.exe)
+
+**[Page de téléchargement](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/tag/v1.0.0-beta.1)** · 177,6 Mio · [Vérifier le fichier](#empreinte) · [Installer](#installer) · [Désinstaller](#desinstaller)
+
+Le cycle complet d’installation et de restauration a été testé sur GOG avec la 1.0 Bêta et sur Steam avec la 0.99d. Il reste à le confirmer sur Steam avec la 1.0 Bêta.
 
 > This product contains trademarks and/or copyrighted works of Cyan. All rights reserved by Cyan. This product is not official and is not endorsed by Cyan.
-
-**1.0 Bêta · Windows · Steam et GOG**
-
-Ce projet de fans propose de découvrir l’île de Myst en français, des premiers indices sur le quai aux dialogues des livres rouge et bleu. La traduction couvre les menus, le tutoriel, les indices, les journaux, des inscriptions dans les décors, les sous-titres et le doublage de plusieurs scènes.
-
-**[Accéder à la préversion 1.0 Bêta pour Windows](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/tag/v1.0.0-beta.1)** · Une copie anglaise du jeu est nécessaire.
 
 ## Avant et après
 
@@ -61,9 +67,9 @@ Ouvrez PowerShell dans le dossier contenant `realMyst_FR.exe` et lancez cette co
 
 Comparez les 64 caractères obtenus avec l’empreinte ci-dessus, sans tenir compte des majuscules. Si les valeurs diffèrent, ne lancez pas le programme. Une empreinte identique confirme que les fichiers correspondent, sans garantir à elle seule leur provenance.
 
-## Installer la traduction
+<a id="installer"></a>
 
-Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur Steam ou GOG.
+## Installer la traduction
 
 1. Fermez le jeu et quittez complètement Steam et GOG Galaxy, puis lancez `realMyst_FR.exe`. La traduction est intégrée. Vous n’avez besoin d’aucune archive supplémentaire.
 2. Choisissez la copie Steam ou GOG dans la liste. Aucun dossier n’est présélectionné. Si votre copie est absente, utilisez **Parcourir** pour choisir le dossier contenant `realMyst.exe`.
@@ -75,6 +81,8 @@ Conservez le dossier `Sauvegarde_realMyst_FR_86` créé dans le dossier du jeu. 
 ## Choisir le clavier
 
 Dans les réglages du jeu, cochez **Clavier AZERTY** pour utiliser **ZQSD** en déplacement libre. Décochez cette case pour revenir au **QWERTY** et aux touches **WASD**. Les pictogrammes et le tutoriel suivent la disposition choisie. Le jeu mémorise ce choix sans modifier le clavier de Windows.
+
+<a id="desinstaller"></a>
 
 ## Revenir à la version anglaise
 
@@ -108,5 +116,3 @@ Dans **Issues**, choisissez **New issue** puis **Signaler une anomalie**. Préci
 - **Cyan** — création du jeu original.
 - **Mystpedia** — transcriptions utilisées pour la relecture des dialogues d’[Achenar](https://www.mystpedia.net/mystpedia/index.php?title=Achenar_Paroles_Myst_1) et de [Sirrus](https://www.mystpedia.net/mystpedia/index.php?title=Sirrus_Paroles_Myst_1).
 - **ChatGPT** — assistance technique et rédaction.
-
-![Fenêtre À propos de la bêta 0.99](images/credits.png)
