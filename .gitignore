@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/anomalie.md
+!/images/
+!/images/installation.webp
+!/images/credits.png
