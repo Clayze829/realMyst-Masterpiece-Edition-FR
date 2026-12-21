@@ -8,9 +8,31 @@ Ce projet de fans propose de découvrir l’île de Myst en français, des premi
 
 La bêta est en essai privé. Ce dépôt rassemble la documentation et les signalements. Il ne contient ni installateur ni données du jeu.
 
-![L’installateur reconnaît les 252 fichiers de la version anglaise avant installation](images/installation.webp)
+## Avant et après
 
-*Capture de la bêta 0.99 sur GOG.*
+Les captures ont été prises en jeu pendant le développement. Le cadrage varie légèrement entre les deux langues.
+
+| Carte de la tour · anglais | Carte de la tour · français |
+| --- | --- |
+| ![Tower Rotation](images/tour-en.webp) | ![Rotation de la tour](images/tour-fr.webp) |
+
+<details>
+<summary>Voir le générateur et l’imageur (indices d’énigmes)</summary>
+
+| Version anglaise | Version française |
+| --- | --- |
+| ![Cadrans du générateur en anglais](images/generateur-en.webp) | ![Tension, tension de la fusée et interrupteurs du générateur](images/generateur-fr.webp) |
+| ![Réglages de l’imageur en anglais](images/imageur-en.webp) | ![Réglages de l’imageur dimensionnel en français](images/imageur-fr.webp) |
+
+</details>
+
+## Où trouver l’installateur ?
+
+La bêta reste privée. Aucun téléchargement public n’est proposé pour le moment. Les testeurs qui disposent de `realMyst_FR.exe` peuvent [vérifier son empreinte](#empreinte) avant de le lancer. Le ZIP du code source de GitHub ne contient pas l’installateur.
+
+![Choix entre les dossiers Steam et GOG dans la liste des installations](images/selection.webp)
+
+*Sélection du dossier dans la bêta 0.99e. Pour une copie manuelle, utilisez Parcourir.*
 
 ## Notes de version — 1.0 Bêta
 
@@ -21,9 +43,11 @@ Cette première bêta 1.0 regroupe les améliorations testées au fil des versio
 - **Dialogues** — Les livres rouge et bleu disposent de sous-titres français. La durée de certaines séquences a été ajustée pour mieux synchroniser les lèvres avec les voix françaises.
 - **Restauration** — L’installateur conserve les fichiers originaux. En cas de fichier inconnu, vérifiez le dossier indiqué avant de poursuivre et conservez la sauvegarde.
 
+<a id="empreinte"></a>
+
 ## Vérifier le téléchargement sous Windows
 
-Le rapport de contrôle Windows de la bêta 1.0 indique une taille de **186 225 664 octets** pour `realMyst_FR.exe`. Voici son empreinte SHA-256 de référence.
+Le rapport de contrôle Windows de la bêta 1.0 indique une taille de **186 225 664 octets** pour `realMyst_FR.exe`. Son empreinte SHA-256 figure aussi dans [realMyst_FR.exe.sha256](realMyst_FR.exe.sha256).
 
 ```text
 96106dd2fe5f8c6de5f2e57f20c8d6573057096b503d824a1d8588ab7e2da3c4
