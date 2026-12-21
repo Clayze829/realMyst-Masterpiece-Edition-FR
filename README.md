@@ -2,11 +2,11 @@
 
 > This product contains trademarks and/or copyrighted works of Cyan. All rights reserved by Cyan. This product is not official and is not endorsed by Cyan.
 
-**1.0 Bêta privée · Windows · Steam et GOG**
+**1.0 Bêta · Windows · Steam et GOG**
 
 Ce projet de fans propose de découvrir l’île de Myst en français, des premiers indices sur le quai aux dialogues des livres rouge et bleu. La traduction couvre les menus, le tutoriel, les indices, les journaux, des inscriptions dans les décors, les sous-titres et le doublage de plusieurs scènes.
 
-La bêta est en essai privé. Ce dépôt rassemble la documentation et les signalements. Il ne contient ni installateur ni données du jeu.
+**[Accéder à la préversion 1.0 Bêta pour Windows](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/tag/v1.0.0-beta.1)** · Une copie anglaise du jeu est nécessaire.
 
 ## Avant et après
 
@@ -28,7 +28,7 @@ Les captures ont été prises en jeu pendant le développement. Le cadrage varie
 
 ## Où trouver l’installateur ?
 
-La bêta reste privée. Aucun téléchargement public n’est proposé pour le moment. Les testeurs qui disposent de `realMyst_FR.exe` peuvent [vérifier son empreinte](#empreinte) avant de le lancer. Le ZIP du code source de GitHub ne contient pas l’installateur.
+Sur la [page de la préversion](https://github.com/Clayze829/realMyst-Masterpiece-Edition-FR/releases/tag/v1.0.0-beta.1), ouvrez **Assets**, sélectionnez `realMyst_FR.exe` (177,6 Mio) puis [vérifiez son empreinte](#empreinte) avant de le lancer. Le ZIP du code source de GitHub ne contient pas l’installateur.
 
 ![Choix entre les dossiers Steam et GOG dans la liste des installations](images/selection.webp)
 
