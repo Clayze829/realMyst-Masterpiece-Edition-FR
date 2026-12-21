@@ -23,13 +23,19 @@ Cette première bêta 1.0 regroupe les améliorations testées au fil des versio
 
 ## Vérifier le téléchargement sous Windows
 
-Une fois l’empreinte de référence disponible, ouvrez PowerShell dans le dossier contenant `realMyst_FR.exe` et lancez cette commande avant l’installation.
+Le rapport de contrôle Windows de la bêta 1.0 indique une taille de **186 225 664 octets** pour `realMyst_FR.exe`. Voici son empreinte SHA-256 de référence.
+
+```text
+96106dd2fe5f8c6de5f2e57f20c8d6573057096b503d824a1d8588ab7e2da3c4
+```
+
+Ouvrez PowerShell dans le dossier contenant `realMyst_FR.exe` et lancez cette commande avant l’installation.
 
 ```powershell
 (Get-FileHash -LiteralPath '.\realMyst_FR.exe' -Algorithm SHA256).Hash
 ```
 
-Comparez les 64 caractères au début du fichier `realMyst_FR.exe.sha256` de la même version, sans tenir compte des majuscules. Si les valeurs diffèrent, ne lancez pas le programme. Une empreinte identique confirme que les fichiers correspondent, sans garantir à elle seule leur provenance.
+Comparez les 64 caractères obtenus avec l’empreinte ci-dessus, sans tenir compte des majuscules. Si les valeurs diffèrent, ne lancez pas le programme. Une empreinte identique confirme que les fichiers correspondent, sans garantir à elle seule leur provenance.
 
 ## Installer la traduction
 
