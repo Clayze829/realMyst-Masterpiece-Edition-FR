@@ -2,7 +2,7 @@
 
 > This product contains trademarks and/or copyrighted works of Cyan. All rights reserved by Cyan. This product is not official and is not endorsed by Cyan.
 
-**0.99d Bêta · Windows · Steam et GOG**
+**1.0 Bêta en préparation · Windows · Steam et GOG**
 
 Ce projet de fans propose de découvrir l’île de Myst en français, des premiers indices sur le quai aux dialogues des livres rouge et bleu. La traduction couvre les menus, le tutoriel, les indices, les journaux, des inscriptions dans les décors, les sous-titres et le doublage de plusieurs scènes.
 
@@ -17,7 +17,7 @@ La bêta est en essai privé. Ce dépôt rassemble la documentation et les signa
 Pour les testeurs disposant de l’exécutable autonome et d’une copie originale anglaise de realMyst: Masterpiece Edition sur Steam ou GOG.
 
 1. Fermez le jeu et quittez complètement Steam et GOG Galaxy, puis lancez `realMyst_FR.exe`. La traduction est intégrée. Vous n’avez besoin d’aucune archive supplémentaire.
-2. L’installateur recherche Steam en premier, puis GOG. Contrôlez le dossier sélectionné, surtout si vous avez plusieurs copies. Avec **Parcourir**, choisissez le dossier qui contient `realMyst.exe`.
+2. Choisissez la copie Steam ou GOG dans la liste. Aucun dossier n’est présélectionné. Si votre copie est absente, utilisez **Parcourir** pour choisir le dossier contenant `realMyst.exe`.
 3. Cliquez sur **Vérifier**. La barre à 100 % indique la fin du contrôle. La ligne **0 / 252 FR** indique que le jeu est en anglais.
 4. Vérifiez l’espace disponible, cliquez sur **Installer** et attendez **252 / 252 FR** avant de lancer le jeu.
 
@@ -29,7 +29,7 @@ Dans les réglages du jeu, cochez **Clavier AZERTY** pour utiliser **ZQSD** en d
 
 ## Revenir à la version anglaise
 
-Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même installateur, sélectionnez la même copie et cliquez sur **Désinstaller**. Attendez **0 / 252 FR**. En cas d’erreur, conservez la sauvegarde et consultez **Journal** avant toute nouvelle tentative.
+Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même installateur, sélectionnez la même copie, cliquez sur **Vérifier**, puis sur **Désinstaller** lorsque le compteur indique **252 / 252 FR**. Attendez **0 / 252 FR**. En cas d’erreur, conservez la sauvegarde et consultez **Journal** avant toute nouvelle tentative.
 
 ## Ce qui a été testé
 
@@ -38,8 +38,11 @@ Fermez le jeu et quittez complètement Steam et GOG Galaxy. Relancez le même in
 | Steam, build 3136950 | 0.99d | Installation, lancement en français, désinstallation et relance en anglais |
 | GOG | 0.99 | Installation, journal et retour en anglais |
 | GOG | 0.99c | Case AZERTY, déplacements et pictogrammes |
+| GOG, copie de test | 0.99d | Installation sur la base anglaise vérifiée |
+| GOG, copie de test | 0.99e | Sélection manuelle, vérification, désinstallation et réinstallation |
+| Steam et GOG | 0.99e | Détection simultanée des deux installations |
 
-Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. Il reste à tester la 0.99d sur une copie GOG vierge et à vérifier toutes les scènes et fins en jeu.
+Les 252 chemins contrôlés sur cette version Steam correspondent à la référence anglaise GOG. Le compteur vérifie les fichiers. La 1.0 Bêta reprend le kit 0.99d et le mécanisme de restauration 0.99e. Sa compilation et son exécution sous Windows restent à confirmer. La vérification de toutes les scènes et fins en jeu reste à terminer.
 
 ## Pourquoi certaines vidéos ralentissent-elles légèrement ?
 
